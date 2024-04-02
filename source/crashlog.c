@@ -101,7 +101,7 @@ static void log_crash( int signum, void *context )
             }
             if( signum < _NSIG )
             {
-                signame = strdup( strsignal (signal) );
+                signame = strdup( strsignal (signum) );
                 if( signame != NULL )
                 {
                     ptmp = signame;
